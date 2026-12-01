@@ -1,6 +1,6 @@
 cask "gembala" do
-  version "0.1.13"
-  sha256 "30ceec2d9805a82f5ab8a6458fe71539bd0c7e901f7cf6b3b0a4b30d0bf5e74d"
+  version "0.1.14"
+  sha256 "987ceac4184cc269af905e0f5e51834d758f3758485d077359f5852b395a537b"
 
   url "https://github.com/AHanif52/gembala/releases/download/v#{version}/Gembala-#{version}-arm64.zip"
   name "Gembala"
